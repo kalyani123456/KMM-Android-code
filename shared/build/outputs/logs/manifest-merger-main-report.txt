@@ -1,0 +1,13 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml:2:13-83
+INJECTED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml:2:13-83
+	package
+		INJECTED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml
+	xmlns:android
+		ADDED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml:2:23-81
+uses-sdk
+INJECTED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml reason: use-sdk injection requested
+INJECTED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml
+	android:minSdkVersion
+		INJECTED from /Users/kalyanimeshram/AndroidStudioProjects/KMM/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest3338939684937801479.xml
